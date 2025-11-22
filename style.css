@@ -9,7 +9,7 @@ body {
 }
 
 .banner {
-  background-image: url('/images/sora-sagano-8sOZJ8JF0S8-unsplash.jpg');
+  background-image: url('images/sora-sagano-8sOZJ8JF0S8-unsplash.jpg');
   background-size: cover;
   color: white;
   padding: 100px 0;
