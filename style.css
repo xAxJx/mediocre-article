@@ -1,0 +1,98 @@
+body {
+  color: black;
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: lighter;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: pink;
+}
+
+.banner {
+  background-image: url('/images/sora-sagano-8sOZJ8JF0S8-unsplash.jpg');
+  background-size: cover;
+  color: white;
+  padding: 100px 0;
+  justify-content: center;
+  text-align: center;
+}
+
+.banner h1 {
+  color: white;
+  text-shadow: 5px 5px 5px rgba(0,0,0,0.8);
+}
+
+.banner p {
+  font-size: 30px;
+  font-style: italic;
+  font-weight: lighter;
+  opacity: 0.9;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+h1, h2, h3 {
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #505050;
+}
+
+a {
+  text-decoration: none;
+  color: palevioletred;
+}
+
+.link-major {
+  background-image: linear-gradient(to bottom, pink, pink);
+  color: purple;
+  font-weight: lighter;
+  font-size: 25px;
+  font-style: italic;
+}
+
+.link-major:hover {
+  background-image: linear-gradient(to bottom, pink, palevioletred);
+}
+
+.background {
+  background-color: #FCE6EC;
+  height: 100vh;
+}
+
+.article, .author {
+  background-color: white;
+  width: 700px;
+  margin: auto auto;
+  padding:  50px 50px;
+}
+
+.author {
+  margin: 30px auto;
+  box-shadow: 0, 0, 10, 10, black;
+}
+
+
+@media(max-width: 900px) {
+  .article, .author {
+    width: 700px;
+  }
+}
+
+@media(max-width: 750px) {
+  .article, .author {
+    width: 500px;
+  }
+}
+
+@media(max-width: 500px) {
+  .article, .author {
+    width: 350px;
+  }
+
+  .banner h1 {
+    font-size: 30px;
+  }
+
+  .banner p {
+    font-size: 20px;
+  }
+}
